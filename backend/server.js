@@ -9,7 +9,10 @@ const app = express();
 
 connectDB();
 
-app.use(cors());
+app.use(cors({
+  origin:"https://task-tracker-pearl-five.vercel.app/"
+}
+));
 app.use(express.json());
 
 app.use("/api/tasks", taskRoutes);
